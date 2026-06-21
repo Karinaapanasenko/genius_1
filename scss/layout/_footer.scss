@@ -1,0 +1,81 @@
+.footer {
+  padding: 32px 0;
+}
+
+.footer-container {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-navigation,
+.footer-address {
+  flex-basis: 50%;
+  display: flex;
+  gap: 20px;
+}
+
+.footer-logo,
+.footer-menu {
+  flex-grow: 1;
+}
+
+.address-list,
+.address-info {
+  flex-grow: 1;
+}
+
+.address-link {
+  color: var(--color-primary-light);
+  font-size: 16px;
+  font-weight: 300;
+  text-decoration: none;
+}
+
+.address-link:hover {
+  color: var(--color-brand-light);
+}
+
+.address-icon {
+  fill: var(--color-primary-light);
+}
+
+.address-icon:hover {
+  fill: var(--color-brand-light);
+}
+
+.address-coryright {
+  font-size: 14px;
+}
+
+.footer {
+  position: relative;
+  background-image: url(../img/black-footer.png);
+  background-color: var(--color-primary-dark);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.footer::before {
+  position: absolute;
+  content: "";
+  background-image: url(../img/bake1.png);
+  width: 180px;
+  height: 120px;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  bottom: 0;
+  left: 0;
+}
+
+.footer::after {
+  position: absolute;
+  content: "";
+  background-image: url(../img/bake2.png);
+  width: 380px;
+  height: 190px;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  bottom: 0;
+  right: 0;
+}
